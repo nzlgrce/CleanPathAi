@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.cleanpathai">
+
+    <!-- ===== PERMISSIONS ===== -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- ===== APPLICATION ===== -->
+    <application
+        android:name=".CleanPathApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="CleanPath AI"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CleanPathAi">
+        
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyB4VDcAPpuCNFWocqqFSAZFfbL66sBrWB4" />
+
+        <!-- Splash Screen -->
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Sign Up -->
+        <activity
+            android:name=".SignUpPageActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Reset Password (Firebase Dynamic Link) -->
+        <activity
+            android:name=".ResetPasswordActivity"
+            android:exported="true"> <!-- exported MUST be true for deep links -->
+
+            <!-- 🔥 Dynamic Link for password reset -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:scheme="https"
+                    android:host="cleanpath.page.link"
+                    android:pathPrefix="/resetPassword" />
+            </intent-filter>
+        </activity>
+
+        <!-- OTP Verification -->
+        <activity android:name=".OtpVerifyActivity" android:exported="false" />
+        <!-- User Account & Profile -->
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" />
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".LoginPageActivity" android:exported="false" />
+        <!-- Main App Screens -->
+        <activity android:name=".HomeScreenActivity" android:exported="false" />
+        <activity android:name=".ReportWasteActivity" android:exported="false" />
+        <activity android:name=".BarangayTipsActivity" android:exported="false" />
+        <activity android:name=".ViewReportsActivity" android:exported="false" />
+        <activity android:name=".ChatAiActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".NotificationsActivity" android:exported="false" />
+        <activity android:name=".MapActivity" android:exported="false" />
+        <activity android:name=".MapSelectionActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

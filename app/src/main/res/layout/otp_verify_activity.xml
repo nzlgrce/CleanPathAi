@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_splash"
+    android:padding="28dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/btn_card"
+        android:padding="30dp"
+        android:elevation="14dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter OTP"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0E7C4F"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/inputOtp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="6-digit OTP"
+            android:padding="16dp"
+            android:inputType="number"
+            android:textSize="18sp"
+            android:background="@drawable/input_field" />
+
+        <Button
+            android:id="@+id/btnVerify"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="VERIFY OTP"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/btn_primary" />
+
+    </LinearLayout>
+</RelativeLayout>

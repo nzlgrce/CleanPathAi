@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F8FAFC">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Waste Location"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#0F172A"
+        android:layout_marginBottom="16dp"
+        android:gravity="center" />
+
+    <!-- Map View for Location Selection -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/btn_card"
+        android:padding="4dp">
+
+        <fragment
+            android:id="@+id/mapSelection"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/btnCurrentLocation"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="12dp"
+        android:text="Use My Current Location"
+        android:textSize="14sp"
+        android:background="@drawable/btn_card"
+        android:textColor="#0F172A" />
+
+    <!-- Map Type Toggle Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnMapTypeNormal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/btn_card"
+            android:text="Normal"
+            android:textSize="12sp"
+            android:textColor="#0F172A" />
+
+        <Button
+            android:id="@+id/btnMapTypeSatellite"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/btn_card"
+            android:text="Satellite"
+            android:textSize="12sp"
+            android:textColor="#0F172A" />
+
+        <Button
+            android:id="@+id/btnMapTypeTerrain"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/btn_card"
+            android:text="Terrain"
+            android:textSize="12sp"
+            android:textColor="#0F172A" />
+    </LinearLayout>
+
+    <!-- Confirm Button -->
+    <Button
+        android:id="@+id/btnConfirmLocation"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:text="Confirm Location"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:background="@drawable/btn_primary"
+        android:textColor="@android:color/white"
+        android:elevation="8dp"
+        android:letterSpacing="0.05" />
+
+</LinearLayout>

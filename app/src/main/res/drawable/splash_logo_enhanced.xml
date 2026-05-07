@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"/>
+    
+    <!-- Path/Road (Horizontal) - Enhanced -->
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M10,70h80v8H10z"/>
+    
+    <!-- Path Dashed Lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,72h8v4h-8zM40,72h8v4h-8zM60,72h8v4h-8zM80,72h8v4h-8z"/>
+    
+    <!-- AI Robot Head - Enhanced -->
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M35,15h30c3,0 5,2 5,5v12c0,3 -2,5 -5,5H35c-3,0 -5,-2 -5,-5V20c0,-3 2,-5 5,-5z"/>
+    
+    <!-- Robot Eyes - Enhanced -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,22c0,2 1.5,3.5 3.5,3.5s3.5,-1.5 3.5,-3.5 -1.5,-3.5 -3.5,-3.5 -3.5,1.5 -3.5,3.5z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22c0,2 1.5,3.5 3.5,3.5s3.5,-1.5 3.5,-3.5 -1.5,-3.5 -3.5,-3.5 -3.5,1.5 -3.5,3.5z"/>
+    
+    <!-- Robot Body - Enhanced -->
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M38,32h24v22H38z"/>
+    
+    <!-- Chest Panel - Enhanced -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,38h16v6H42z"/>
+    
+    <!-- AI Symbol on Chest -->
+    <path
+        android:fillColor="#16A085"
+        android:pathData="M46,40h2v2h-2zM48,40h2v2h-2zM50,40h2v2h-2zM52,40h2v2h-2z"/>
+    <path
+        android:fillColor="#16A085"
+        android:pathData="M46,42h6v2h-6z"/>
+    
+    <!-- Cleaning Sparkle (Left) - Enhanced -->
+    <path
+        android:fillColor="#16A085"
+        android:pathData="M15,25h3v3h-3zM15,24h3v3h-3zM14,25h3v3h-3zM16,25h3v3h-3z"/>
+    
+    <!-- Cleaning Sparkle (Right) - Enhanced -->
+    <path
+        android:fillColor="#16A085"
+        android:pathData="M82,25h3v3h-3zM82,24h3v3h-3zM81,25h3v3h-3zM83,25h3v3h-3z"/>
+    
+    <!-- Clean Leaves (Bottom Left) - Enhanced -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M8,75c3,-3 7,-3 10,0c1.5,1.5 1.5,4.5 -1.5,6c-3,1.5 -7.5,0 -7.5,-6z"/>
+    
+    <!-- Clean Leaves (Bottom Right) - Enhanced -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M82,75c3,-3 7,-3 10,0c1.5,1.5 1.5,4.5 -1.5,6c-3,1.5 -7.5,0 -7.5,-6z"/>
+    
+    <!-- Decorative Circles for Depth -->
+    <path
+        android:fillColor="#E8F8F5"
+        android:pathData="M25,20c0,3 2,5 5,5s5,-2 5,-5 -2,-5 -5,-5 -5,2 -5,5z"/>
+    <path
+        android:fillColor="#E8F8F5"
+        android:pathData="M65,20c0,3 2,5 5,5s5,-2 5,-5 -2,-5 -5,-5 -5,2 -5,5z"/>
+    
+</vector>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

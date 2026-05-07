@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:shape="rectangle"
+    tools:ignore="ExtraText">
+
+    <!-- Soft white-blue gradient -->
+    <gradient
+        android:startColor="#E3F2FD"
+        android:endColor="#BBDEFB"
+        android:angle="270" />
+
+    <corners
+        android:radius="8dp"/>
+
+    <!-- Optional light border -->
+    <stroke
+        android:color="#90CAF9" />  <!-- light blue border -->
+</shape>

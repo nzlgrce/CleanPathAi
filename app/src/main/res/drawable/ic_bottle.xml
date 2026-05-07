@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Bottle -->
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M10,2h4v2h-4z"/>
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M9,4h6v16H9z"/>
+    <!-- Cap -->
+    <path
+        android:fillColor="#16A085"
+        android:pathData="M8,4h8v2H8z"/>
+    <!-- Reusable Symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,8h2v8h-2z"/>
+</vector>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

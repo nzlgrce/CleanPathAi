@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Enhanced gradient background -->
+    <gradient
+        android:startColor="#FF5252"
+        android:endColor="#E53935"
+        android:angle="135"
+        android:type="linear" />
+    
+    <!-- Size -->
+    <size
+        android:width="22dp"
+        android:height="22dp" />
+    
+    <!-- Border for better visibility -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFFFFF" />
+    
+</shape>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

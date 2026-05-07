@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Outer eye shape -->
+    <path
+        android:fillColor="#5A5A5A"
+        android:pathData="M12,4C7,4 2.8,7.2 1,12c1.8,4.8 6,8 11,8s9.2,-3.2 11,-8c-1.8,-4.8 -6,-8 -11,-8z" />
+
+    <!-- Hidden pupil (faded since eye is OFF) -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M12,9.5c-1.9,0 -3.5,1.6 -3.5,3.5s1.6,3.5 3.5,3.5 3.5,-1.6 3.5,-3.5 -1.6,-3.5 -3.5,-3.5z" />
+
+    <!-- Smooth stylish slash -->
+    <path
+        android:strokeColor="#FF4D4D"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M3,4 L21,20" />
+</vector>

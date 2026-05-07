@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Enhanced Bell Icon -->
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M12,22a2,2 0,0 0,2 -2H10a2,2 0,0 0,2 2zM18,16v-5a6,6 0,0 0,-4 -5.66V4a2,2 0,0 0,-4 0v1.34A6,6 0,0 0,6 11v5l-2,2v1h16v-1z" />
+    
+    <!-- Inner highlight for depth -->
+    <path
+        android:fillColor="#16A085"
+        android:pathData="M12,2a4,4 0,0 1,4 4v1.34A6,6 0,0 1,18 11v5l-2,2H8l-2,-2v-5a6,6 0,0 1,2 -3.66V6a4,4 0,0 1,4 -4z"
+        android:fillAlpha="0.3" />
+    
+</vector>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

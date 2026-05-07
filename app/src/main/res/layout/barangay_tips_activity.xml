@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_splash">
+
+    <!-- Top Bar -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="@drawable/header_gradient">
+
+            <ImageButton
+                android:id="@+id/btnBackTop"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_back"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="20dp"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="Back" />
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_tip_icon"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Barangay Waste Tips"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:letterSpacing="0.02" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topBar"
+        android:padding="15dp"
+        android:scrollbars="none"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Subtitle -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Essential tips for a cleaner and healthier barangay"
+                android:textSize="16sp"
+                android:textColor="#64748B"
+                android:gravity="center"
+                android:paddingBottom="5dp"
+                android:lineSpacingMultiplier="1.4" />
+
+            <!-- TIP CARD 1 -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardUseCompatPadding="true"
+                app:cardCornerRadius="5dp"
+                app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_ai_insight_bg">
+
+                    <!-- Icon with Background -->
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/segrate"
+                            app:tint="@color/cleanpath_primary_variant"
+                            android:layout_gravity="center" />
+                    </FrameLayout>
+
+                    <!-- Text Content -->
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="1. Segregate Properly"
+                            android:textColor="#0F172A"
+                            android:textStyle="bold"
+                            android:textSize="19sp"
+                            android:paddingBottom="8dp"
+                            android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Sort biodegradable, recyclable, and residual waste to keep your barangay clean."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 2 -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardUseCompatPadding="true"
+                app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_card">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/avoid"
+                            app:tint="@color/design_default_color_error"
+                            android:layout_gravity="center" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="2. Avoid Burning Trash"
+                            android:textColor="#0F172A"
+                            android:textStyle="bold"
+                            android:textSize="19sp"
+                            android:paddingBottom="8dp"
+                            android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Burning garbage releases dangerous toxins harmful to health and the environment."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 3 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_ai_insight_bg">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/schedule"
+                            app:tint="@color/cleanpath_primary_variant"
+                            android:layout_gravity="center" />
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="3. Follow Collection Schedules"
+                            android:textColor="#0F172A"
+                            android:textStyle="bold"
+                            android:textSize="19sp"
+                            android:paddingBottom="8dp"
+                            android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Dispose waste only during collection times to avoid pests and foul odor."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 4 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_card">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@android:drawable/ic_dialog_info"
+                            android:layout_gravity="center"
+                            app:tint="@color/design_default_color_error" />
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="4. Minimize Plastic Usage"
+                            android:textColor="#0F172A"
+                            android:textStyle="bold"
+                            android:textSize="19sp"
+                            android:paddingBottom="8dp"
+                            android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Use eco-bags, reusable containers, and refillable bottles to reduce plastic waste."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 5 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_ai_insight_bg">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/report"
+                            android:layout_gravity="center"
+                            app:tint="@color/cleanpath_primary_variant"/>
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="5. Report Illegal Dumping"
+                        android:textColor="#0F172A"
+                        android:textStyle="bold"
+                        android:textSize="19sp"
+                        android:paddingBottom="8dp"
+                        android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Report improper waste disposal immediately to barangay officials."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 6 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_card">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/compost_24px"
+                            android:layout_gravity="center"
+                            app:tint="@color/buttonColor"/>
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="6. Compost Organic Waste"
+                        android:textColor="#0F172A"
+                        android:textStyle="bold"
+                        android:textSize="19sp"
+                        android:paddingBottom="8dp"
+                        android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Turn kitchen scraps and garden waste into nutrient-rich compost for your plants."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 7 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_ai_insight_bg">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                        android:src="@drawable/ic_bin_covered"
+                        android:layout_gravity="center" />
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="7. Keep Waste Bins Covered"
+                        android:textColor="#0F172A"
+                        android:textStyle="bold"
+                        android:textSize="19sp"
+                        android:paddingBottom="8dp"
+                        android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Always cover your waste bins to prevent pests, odors, and contamination."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 8 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_card">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/electronics"
+                            android:layout_gravity="center"
+                            app:tint="@color/cleanpath_primary_variant"/>
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="8. Recycle Electronics Properly"
+                        android:textColor="#0F172A"
+                        android:textStyle="bold"
+                        android:textSize="19sp"
+                        android:paddingBottom="8dp"
+                        android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Don't throw away old electronics. Bring them to designated recycling centers."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 9 -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardUseCompatPadding="true"
+            app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_ai_insight_bg">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/water_bottle_24px"
+                            android:layout_gravity="center"
+                            app:tint="@color/cleanpath_primary"/>
+                </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="9. Use Reusable Water Bottles"
+                        android:textColor="#0F172A"
+                        android:textStyle="bold"
+                        android:textSize="19sp"
+                        android:paddingBottom="8dp"
+                        android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Carry a reusable water bottle instead of buying single-use plastic bottles."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <!-- TIP CARD 10 -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardUseCompatPadding="true"
+                app:cardBackgroundColor="@android:color/transparent">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:padding="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/btn_card">
+
+                    <FrameLayout
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginEnd="18dp">
+                        
+                        <ImageView
+                            android:layout_width="64dp"
+                            android:layout_height="64dp"
+                            android:src="@drawable/tip_icon_bg"
+                            android:scaleType="fitXY" />
+                        
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:src="@drawable/ic_community"
+                            android:layout_gravity="center" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="10. Participate in Clean-up Drives"
+                            android:textColor="#0F172A"
+                            android:textStyle="bold"
+                            android:textSize="19sp"
+                            android:paddingBottom="8dp"
+                            android:letterSpacing="0.01" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Join community clean-up activities to help maintain a cleaner and healthier barangay."
+                            android:textColor="#64748B"
+                            android:textSize="15sp"
+                            android:lineSpacingMultiplier="1.4" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

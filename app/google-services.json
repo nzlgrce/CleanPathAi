@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "564376766806",
+    "project_id": "cleanpathai",
+    "storage_bucket": "cleanpathai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564376766806:android:cb66ac88b2c159b8816ef7",
+        "android_client_info": {
+          "package_name": "com.example.cleanpathai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWb8MxnAF3G2wB0jBxT4KyjcQeSiBoRiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

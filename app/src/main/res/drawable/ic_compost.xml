@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Leaf -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M12,2C8,6 4,10 4,14c0,4 3.58,8 8,8s8,-4 8,-8c0,-4 -4,-8 -8,-12z"/>
+    <!-- Leaf Vein Center -->
+    <path
+        android:fillColor="#1E8449"
+        android:pathData="M11.5,6h1v12h-1z"/>
+    <!-- Leaf Vein Left -->
+    <path
+        android:fillColor="#1E8449"
+        android:pathData="M8,10.5h8v1h-8z"/>
+    <!-- Leaf Vein Right -->
+    <path
+        android:fillColor="#1E8449"
+        android:pathData="M10,14.5h4v1h-4z"/>
+</vector>
+
